@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>DateHover</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" width="24" height="24" alt="">
+    <span class="name">DateHover</span>
+  </header>
+  <p id="hint" class="hint"></p>
+
+  <h2 id="label"></h2>
+  <div class="opts" role="radiogroup" aria-labelledby="label">
+    <label class="opt"><input type="radio" name="lang" value="auto"><span id="autoLabel"></span></label>
+    <label class="opt"><input type="radio" name="lang" value="en"><span>English</span></label>
+    <label class="opt"><input type="radio" name="lang" value="tr"><span>Türkçe</span></label>
+  </div>
+  <p id="note" class="note"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
